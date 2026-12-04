@@ -292,7 +292,7 @@
 "AGX": {
 "name": "Argan Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 4434412161
+"marketCap": 4371476303
 },
 "AGYS": {
 "name": "Agilysys Inc (DE)",
@@ -1122,7 +1122,7 @@
 "BIP": {
 "name": "Brookfield Infrastructure Partners Inc Subordinate Voting Shares",
 "sector": "Utilities",
-"marketCap": 5665735010
+"marketCap": 36472178135
 },
 "BIPC": {
 "name": "Brookfield Infrastructure Corporation Brookfield Infrastructure Corporation",
@@ -1857,7 +1857,7 @@
 "CM": {
 "name": "Canadian Imperial Bank of Commerce",
 "sector": "Finance",
-"marketCap": 98844644963
+"marketCap": 98049340415
 },
 "CMBT": {
 "name": "CMB.TECH NV",
@@ -2127,7 +2127,7 @@
 "CRDO": {
 "name": "Credo Technology Group Holding Ltd",
 "sector": "Technology",
-"marketCap": 21353217404
+"marketCap": 21482738484
 },
 "CRGY": {
 "name": "Crescent Energy Company",
@@ -2152,7 +2152,7 @@
 "CRM": {
 "name": "Salesforce Inc",
 "sector": "Technology",
-"marketCap": 150452630000
+"marketCap": 145516760000
 },
 "CROX": {
 "name": "Crocs Inc",
@@ -2382,7 +2382,7 @@
 "DCI": {
 "name": "Donaldson Company Inc",
 "sector": "Industrials",
-"marketCap": 10684595691
+"marketCap": 10670866125
 },
 "DD": {
 "name": "DuPont de Nemours Inc",
@@ -2422,7 +2422,7 @@
 "DG": {
 "name": "Dollar General Corporation",
 "sector": "Consumer Discretionary",
-"marketCap": 29568716822
+"marketCap": 29270104758
 },
 "DGX": {
 "name": "Quest Diagnostics Incorporated",
@@ -2487,7 +2487,7 @@
 "DKS": {
 "name": "Dick's Sporting Goods Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 13149569836
+"marketCap": 12313530452
 },
 "DLB": {
 "name": "Dolby Laboratories",
@@ -2542,7 +2542,7 @@
 "DOO": {
 "name": "BRP Inc Common Subordinate Voting Shares",
 "sector": "Consumer Discretionary",
-"marketCap": 4045606172
+"marketCap": 4057059993
 },
 "DORM": {
 "name": "Dorman Products Inc",
@@ -3252,7 +3252,7 @@
 "FIVE": {
 "name": "Five Below Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 11781563490
+"marketCap": 11419186804
 },
 "FIX": {
 "name": "Comfort Systems USA Inc",
@@ -3767,7 +3767,7 @@
 "GTLB": {
 "name": "GitLab Inc",
 "sector": "Technology",
-"marketCap": 9034718000
+"marketCap": 9019356376
 },
 "GTX": {
 "name": "Garrett Motion Inc",
@@ -4032,7 +4032,7 @@
 "HRL": {
 "name": "Hormel Foods Corporation",
 "sector": "Consumer Staples",
-"marketCap": 10737344108
+"marketCap": 10737915985
 },
 "HSBC": {
 "name": "HSBC Holdings plc.",
@@ -4142,7 +4142,7 @@
 "IBP": {
 "name": "Installed Building Products Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 6895057215
+"marketCap": 6898510278
 },
 "ICE": {
 "name": "Intercontinental Exchange Inc",
@@ -4682,7 +4682,7 @@
 "KSS": {
 "name": "Kohl's Corporation",
 "sector": "Consumer Discretionary",
-"marketCap": 3075902953
+"marketCap": 3010481752
 },
 "KT": {
 "name": "KT Corporation",
@@ -5027,7 +5027,7 @@
 "M": {
 "name": "Macy's Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 5341062411
+"marketCap": 5299488624
 },
 "MA": {
 "name": "Mastercard Incorporated",
@@ -5172,7 +5172,7 @@
 "MDT": {
 "name": "Medtronic plc.",
 "sector": "Health Care",
-"marketCap": 118895866876
+"marketCap": 113993447783
 },
 "MDU": {
 "name": "MDU Resources Group Inc (Holding Company)",
@@ -5762,7 +5762,7 @@
 "NP": {
 "name": "Neptune Insurance Holdings Inc",
 "sector": "Finance",
-"marketCap": 3605593069
+"marketCap": 3601523997
 },
 "NPO": {
 "name": "Enpro Inc",
@@ -5822,7 +5822,7 @@
 "NTSK": {
 "name": "Netskope Inc",
 "sector": "Technology",
-"marketCap": 15130004308
+"marketCap": 15425908669
 },
 "NU": {
 "name": "Nu Holdings Ltd.",
@@ -5977,7 +5977,7 @@
 "OKTA": {
 "name": "Okta Inc",
 "sector": "Technology",
-"marketCap": 40574189180
+"marketCap": 40607565114
 },
 "OLED": {
 "name": "Universal Display Corporation",
@@ -6747,7 +6747,7 @@
 "RBRK": {
 "name": "Rubrik Inc",
 "sector": "Technology",
-"marketCap": 24636058818
+"marketCap": 24858209876
 },
 "RCI": {
 "name": "Rogers Communication Inc",
@@ -7257,7 +7257,7 @@
 "SIG": {
 "name": "Signet Jewelers Limited Common Shares",
 "sector": "Consumer Discretionary",
-"marketCap": 3890732854
+"marketCap": 3769151600
 },
 "SIGI": {
 "name": "Selective Insurance Group Inc",
@@ -7817,7 +7817,7 @@
 "TD": {
 "name": "Toronto Dominion Bank (The)",
 "sector": "Finance",
-"marketCap": 183621053178
+"marketCap": 182555132612
 },
 "TDC": {
 "name": "Teradata Corporation",
@@ -8232,7 +8232,7 @@
 "TXR": {
 "name": "Torex Resources Inc Common Shares",
 "sector": "",
-"marketCap": 4455790800
+"marketCap": 4323543293
 },
 "TXRH": {
 "name": "Texas Roadhouse Inc",
@@ -8327,7 +8327,7 @@
 "ULTA": {
 "name": "Ulta Beauty Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 27207006372
+"marketCap": 26716214742
 },
 "UMBF": {
 "name": "UMB Financial Corporation",
@@ -8647,7 +8647,7 @@
 "VSXY": {
 "name": "Victorias Secret & Co.",
 "sector": "Consumer Discretionary",
-"marketCap": 5527647903
+"marketCap": 5534842837
 },
 "VTMX": {
 "name": "Corporacion Inmobiliaria Vesta S.A.B de C.V. American Depositary Shares each representing ten (10) Common Shares",
@@ -9067,7 +9067,7 @@
 "ZS": {
 "name": "Zscaler Inc",
 "sector": "Technology",
-"marketCap": 49732237717
+"marketCap": 49732640417
 },
 "ZTO": {
 "name": "ZTO Express (Cayman) Inc American Depositary Shares each representing one ordinary share.",
