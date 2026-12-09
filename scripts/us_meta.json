@@ -142,7 +142,7 @@
 "ACN": {
 "name": "Accenture plc (Ireland)",
 "sector": "Consumer Discretionary",
-"marketCap": 168491400215
+"marketCap": 169037871976
 },
 "ACT": {
 "name": "Enact Holdings Inc",
@@ -362,7 +362,7 @@
 "ALH": {
 "name": "Alliance Laundry Holdings Inc",
 "sector": "Industrials",
-"marketCap": 5130293735
+"marketCap": 5131926210
 },
 "ALK": {
 "name": "Alaska Air Group Inc",
@@ -712,7 +712,7 @@
 "ASO": {
 "name": "Academy Sports and Outdoors Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 3705201871
+"marketCap": 3652208167
 },
 "ASR": {
 "name": "Grupo Aeroportuario del Sureste S.A. de C.V.",
@@ -1337,7 +1337,7 @@
 "BRC": {
 "name": "Brady Corporation",
 "sector": "Consumer Discretionary",
-"marketCap": 3679712330
+"marketCap": 3669279661
 },
 "BRK-A": {
 "name": "Berkshire Hathaway Inc",
@@ -1377,7 +1377,7 @@
 "BRZE": {
 "name": "Braze Inc",
 "sector": "Technology",
-"marketCap": 5298713520
+"marketCap": 5351651333
 },
 "BSAC": {
 "name": "Banco Santander - Chile ADS",
@@ -1392,7 +1392,7 @@
 "BSP": {
 "name": "Bending Spoons S.p.A.",
 "sector": "Technology",
-"marketCap": 29494535871
+"marketCap": 30874810871
 },
 "BSX": {
 "name": "Boston Scientific Corporation",
@@ -1557,7 +1557,7 @@
 "CASY": {
 "name": "Casey's General Stores Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 26581382505
+"marketCap": 26530235870
 },
 "CAT": {
 "name": "Caterpillar Inc",
@@ -1772,7 +1772,7 @@
 "CHRW": {
 "name": "C.H. Robinson Worldwide Inc",
 "sector": "Industrials",
-"marketCap": 16811536205
+"marketCap": 16818472860
 },
 "CHT": {
 "name": "Chunghwa Telecom Co. Ltd.",
@@ -1947,7 +1947,7 @@
 "CNM": {
 "name": "Core & Main Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 7626429292
+"marketCap": 7473794413
 },
 "CNO": {
 "name": "CNO Financial Group Inc",
@@ -2417,7 +2417,7 @@
 "DELL": {
 "name": "Dell Technologies Inc Class C",
 "sector": "Technology",
-"marketCap": 217365368424
+"marketCap": 213166999157
 },
 "DEO": {
 "name": "Diageo plc",
@@ -2462,7 +2462,7 @@
 "DHT": {
 "name": "DHT Holdings Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 3715230566
+"marketCap": 4110170902
 },
 "DINO": {
 "name": "HF Sinclair Corporation",
@@ -2572,7 +2572,7 @@
 "DOX": {
 "name": "Amdocs Limited",
 "sector": "Technology",
-"marketCap": 4800515999
+"marketCap": 4550776660
 },
 "DPC": {
 "name": "DPC Holdings PLC",
@@ -3677,7 +3677,7 @@
 "GME": {
 "name": "GameStop Corporation",
 "sector": "Consumer Discretionary",
-"marketCap": 12819370156
+"marketCap": 12829131484
 },
 "GMED": {
 "name": "Globus Medical Inc",
@@ -4312,7 +4312,7 @@
 "IOT": {
 "name": "Samsara Inc",
 "sector": "Technology",
-"marketCap": 25403553966
+"marketCap": 25485739545
 },
 "IP": {
 "name": "International Paper Company",
@@ -5007,7 +5007,7 @@
 "LULU": {
 "name": "lululemon athletica inc.",
 "sector": "Consumer Discretionary",
-"marketCap": 10143365788
+"marketCap": 9875123137
 },
 "LUV": {
 "name": "Southwest Airlines Company",
@@ -5337,7 +5337,7 @@
 "MMED": {
 "name": "MiniMed Group Inc",
 "sector": "Health Care",
-"marketCap": 5507424899
+"marketCap": 5510145492
 },
 "MMM": {
 "name": "3M Company",
@@ -6002,7 +6002,7 @@
 "OLLI": {
 "name": "Ollie's Bargain Outlet Holdings Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 5511354950
+"marketCap": 5440652044
 },
 "OMAB": {
 "name": "Grupo Aeroportuario del Centro Norte S.A.B. de C.V. ADS",
@@ -6072,7 +6072,7 @@
 "ORA": {
 "name": "Ormat Technologies Inc",
 "sector": "Utilities",
-"marketCap": 5573647056
+"marketCap": 5617672286
 },
 "ORCL": {
 "name": "Oracle Corporation",
@@ -6237,7 +6237,7 @@
 "PATH": {
 "name": "UiPath Inc",
 "sector": "Technology",
-"marketCap": 5404381591
+"marketCap": 5438037209
 },
 "PAY": {
 "name": "Paymentus Holdings Inc",
@@ -6982,7 +6982,7 @@
 "ROST": {
 "name": "Ross Stores Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 62165575206
+"marketCap": 61890940702
 },
 "RPM": {
 "name": "RPM International Inc",
@@ -7132,12 +7132,12 @@
 "SATA": {
 "name": "Strive Inc Variable Rate Series A Perpetual Preferred Stock",
 "sector": "Finance",
-"marketCap": 9127116987
+"marketCap": 9138360004
 },
 "SATS": {
 "name": "Strive Inc 15% Series A Perpetual SATS Preferred Stock",
 "sector": "Finance",
-"marketCap": 8876193099
+"marketCap": 8887127022
 },
 "SBAC": {
 "name": "SBA Communications Corporation",
@@ -7737,7 +7737,7 @@
 "SUNB": {
 "name": "Sunbelt Rentals Holdings Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 34334200720
+"marketCap": 34313048018
 },
 "SUPN": {
 "name": "Supernus Inc",
@@ -7977,7 +7977,7 @@
 "THO": {
 "name": "Thor Industries Inc",
 "sector": "Industrials",
-"marketCap": 3525059856
+"marketCap": 3525075855
 },
 "TIGO": {
 "name": "Millicom International Cellular S.A.",
@@ -8182,7 +8182,7 @@
 "TTAN": {
 "name": "ServiceTitan Inc",
 "sector": "Technology",
-"marketCap": 7457933581
+"marketCap": 7522100649
 },
 "TTC": {
 "name": "Toro Company (The)",
@@ -8377,7 +8377,7 @@
 "UNFI": {
 "name": "United Natural Foods Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 3351318450
+"marketCap": 3337196501
 },
 "UNH": {
 "name": "UnitedHealth Group Incorporated (DE)",
@@ -9067,7 +9067,7 @@
 "ZETA": {
 "name": "Zeta Global Holdings Corp.",
 "sector": "Technology",
-"marketCap": 8976828452
+"marketCap": 9335256452
 },
 "ZG": {
 "name": "Zillow Group Inc",
