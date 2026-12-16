@@ -2392,7 +2392,7 @@
 "DASH": {
 "name": "DoorDash Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 73143749052
+"marketCap": 73148114092
 },
 "DAVE": {
 "name": "Dave Inc",
@@ -2952,7 +2952,7 @@
 "EQT": {
 "name": "EQT Corporation",
 "sector": "Energy",
-"marketCap": 29012962620
+"marketCap": 29012982471
 },
 "EQX": {
 "name": "Equinox Gold Corp. Common Shares",
@@ -4042,7 +4042,7 @@
 "HPE": {
 "name": "Hewlett Packard Enterprise Company",
 "sector": "Technology",
-"marketCap": 56616372824
+"marketCap": 56024052269
 },
 "HPQ": {
 "name": "HP Inc",
@@ -6547,7 +6547,7 @@
 "POST": {
 "name": "Post Holdings Inc",
 "sector": "Consumer Staples",
-"marketCap": 3208459497
+"marketCap": 3203824586
 },
 "POWL": {
 "name": "Powell Industries Inc",
@@ -7157,12 +7157,12 @@
 "SATA": {
 "name": "Strive Inc Variable Rate Series A Perpetual Preferred Stock",
 "sector": "Finance",
-"marketCap": 8571327802
+"marketCap": 8644494856
 },
 "SATS": {
 "name": "Strive Inc 15% Series A Perpetual SATS Preferred Stock",
 "sector": "Finance",
-"marketCap": 8096989704
+"marketCap": 8166107686
 },
 "SBAC": {
 "name": "SBA Communications Corporation",
@@ -7432,12 +7432,12 @@
 "SMCI": {
 "name": "Super Micro Computer Inc",
 "sector": "Technology",
-"marketCap": 13896512896
+"marketCap": 13943748623
 },
 "SMCIP": {
 "name": "Super Micro Computer Inc Depositary Shares representing a 1/20th Interest in a Share of 7% Series A Mandatory Convertible Preferred Stock",
 "sector": "Technology",
-"marketCap": 24648511252
+"marketCap": 24732294166
 },
 "SMDS": {
 "name": "DS Smith plc American Depositary Shares each representing five (5) ordinary shares",
