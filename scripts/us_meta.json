@@ -52,7 +52,7 @@
 "ABCB": {
 "name": "Ameris Bancorp",
 "sector": "Finance",
-"marketCap": 4597665121
+"marketCap": 4604313430
 },
 "ABCL": {
 "name": "AbCellera Biologics Inc Common Shares",
@@ -807,7 +807,7 @@
 "AVGO": {
 "name": "Broadcom Inc",
 "sector": "Technology",
-"marketCap": 1717217871336
+"marketCap": 1720939795478
 },
 "AVNT": {
 "name": "Avient Corporation",
@@ -2087,7 +2087,7 @@
 "COST": {
 "name": "Costco Wholesale Corporation",
 "sector": "Consumer Discretionary",
-"marketCap": 449728019027
+"marketCap": 449688733236
 },
 "CP": {
 "name": "Canadian Pacific Kansas City Limited Common Shares",
@@ -3627,7 +3627,7 @@
 "GIB": {
 "name": "CGI Inc",
 "sector": "Consumer Discretionary",
-"marketCap": 16988838913
+"marketCap": 16994391733
 },
 "GIL": {
 "name": "Gildan Activewear Inc Sub. Vot.",
@@ -6102,7 +6102,7 @@
 "ORCL": {
 "name": "Oracle Corporation",
 "sector": "Technology",
-"marketCap": 339943519800
+"marketCap": 352952328975
 },
 "ORI": {
 "name": "Old Republic International Corporation",
@@ -7612,7 +7612,7 @@
 "SR": {
 "name": "Spire Inc",
 "sector": "Utilities",
-"marketCap": 4619476300
+"marketCap": 4624486559
 },
 "SRAD": {
 "name": "Sportradar Group AG",
@@ -7825,7 +7825,7 @@
 "marketCap": 10064834120
 },
 "SYY": {
-"name": "Sysco Corporation",
+"name": "Sysco Holdings Corporation",
 "sector": "Consumer Discretionary",
 "marketCap": 37235359984
 },
@@ -8202,7 +8202,7 @@
 "TSN": {
 "name": "Tyson Foods Inc",
 "sector": "Consumer Staples",
-"marketCap": 21819095413
+"marketCap": 21865920095
 },
 "TT": {
 "name": "Trane Technologies plc",
@@ -8217,7 +8217,7 @@
 "TTC": {
 "name": "Toro Company (The)",
 "sector": "Consumer Discretionary",
-"marketCap": 9074431415
+"marketCap": 8954325929
 },
 "TTD": {
 "name": "The Trade Desk Inc",
