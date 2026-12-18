@@ -424,6 +424,49 @@ def main():
     # ── Momentum tab: RS Rating percentile across the whole scanned universe ──
     ratings = rs_ratings(rs_rets)
     momentum = select_momentum(mom_candidates, ratings)
+    # The momentum universe is wider than the main list, so Phase 2 (which only
+    # visits the main list's survivors) never saw most of these tickers: on
+    # 2026-12-19 141 of 246 rows, and the Momentum tab showed a blank sector with
+    # the ticker repeated as the name. Fill from the cache first, then .info,
+    # and merge whatever .info returns back into the cache for next time.
+    missing = [m for m in momentum if not (m.get("sector") or "").strip()]
+    if missing:
+        log(f"[Momentum] fetching metadata for {len(missing)} rows with no sector...")
+        learned = 0
+        for item in missing:
+            t = item["ticker"]
+            cached = META_CACHE.get(t)
+            if cached and cached.get("sector"):
+                item["name"] = cached.get("name") or item["name"]
+                item["sector"] = cached["sector"]
+                if not item.get("marketCap"):
+                    item["marketCap"] = int(cached.get("marketCap") or 0)
+                continue
+            try:
+                info = yf.Ticker(t).info or {}
+                name = info.get("shortName") or info.get("longName")
+                sector = info.get("sector")
+                if name:
+                    item["name"] = name
+                if sector:
+                    item["sector"] = sector
+                    learned += 1
+                if name or sector:
+                    META_CACHE[t] = {"name": name or t,
+                                     "sector": sector or "",
+                                     "marketCap": int(item.get("marketCap") or 0)}
+            except Exception:
+                pass
+        if learned:
+            try:
+                with open(META_CACHE_FILE, "w") as f:
+                    json.dump(dict(sorted(META_CACHE.items())), f,
+                              ensure_ascii=False, indent=0)
+                log(f"[Momentum] metadata cache refreshed → {len(META_CACHE)} tickers")
+            except Exception as e:
+                log(f"[Momentum] could not refresh metadata cache: {str(e)[:80]}")
+        still = sum(1 for m in momentum if not (m.get("sector") or "").strip())
+        log(f"[Momentum] sector still empty for {still}/{len(momentum)} rows")
     finalize_momentum(momentum, history_file, "America/New_York", as_of=session)
     log(f"[Momentum] {len(mom_candidates)} pass ADR/EMA, {len(momentum)} with RS > 90 on 1M/3M/1M+3M "
         f"(universe ranked: {len(rs_rets)})")
