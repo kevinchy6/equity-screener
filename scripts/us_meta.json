@@ -164,6 +164,11 @@
 "sector": "Real Estate",
 "marketCap": 9348409583
 },
+"ADEA": {
+"name": "Adeia Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "ADI": {
 "name": "Analog Devices Inc",
 "sector": "Technology",
@@ -188,6 +193,11 @@
 "name": "Adaptive Biotechnologies Corporation",
 "sector": "Health Care",
 "marketCap": 5233473517
+},
+"ADSE": {
+"name": "ADS-TEC ENERGY PLC",
+"sector": "Industrials",
+"marketCap": 0
 },
 "ADSK": {
 "name": "Autodesk Inc",
@@ -479,6 +489,11 @@
 "sector": "Industrials",
 "marketCap": 22698507168
 },
+"AMSC": {
+"name": "American Superconductor Corpora",
+"sector": "Industrials",
+"marketCap": 0
+},
 "AMT": {
 "name": "American Tower Corporation (REIT)",
 "sector": "Real Estate",
@@ -509,6 +524,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 5465366979
 },
+"ANEL": {
+"name": "Defiance Daily Target 2x Long A",
+"sector": "",
+"marketCap": 0
+},
 "ANET": {
 "name": "Arista Networks Inc",
 "sector": "Telecommunications",
@@ -518,6 +538,11 @@
 "name": "Abercrombie & Fitch Company",
 "sector": "Consumer Discretionary",
 "marketCap": 7576337290
+},
+"ANL": {
+"name": "Adlai Nortye Group Ltd.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "ANT": {
 "name": "Anthropic PBC",
@@ -548,6 +573,11 @@
 "name": "Air Products and Chemicals Inc",
 "sector": "Basic Materials",
 "marketCap": 62743867986
+},
+"APEI": {
+"name": "American Public Education, Inc.",
+"sector": "Consumer Defensive",
+"marketCap": 0
 },
 "APG": {
 "name": "APi Group Corporation",
@@ -659,6 +689,11 @@
 "sector": "Utilities",
 "marketCap": 4655649762
 },
+"ARQQ": {
+"name": "Arqit Quantum Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "ARQT": {
 "name": "Arcutis Biotherapeutics Inc",
 "sector": "Health Care",
@@ -733,6 +768,11 @@
 "name": "ASE Technology Holding Co. Ltd. American Depositary Shares (each representing Two Common Shares)",
 "sector": "Technology",
 "marketCap": 69256552400
+},
+"ASYS": {
+"name": "Amtech Systems, Inc.",
+"sector": "Technology",
+"marketCap": 0
 },
 "ATAT": {
 "name": "Atour Lifestyle Holdings Limited American Depositary Shares",
@@ -828,6 +868,11 @@
 "name": "Avantor Inc",
 "sector": "Industrials",
 "marketCap": 9046170516
+},
+"AVXX": {
+"name": "Defiance Daily Target 2x Long A",
+"sector": "",
+"marketCap": 0
 },
 "AVY": {
 "name": "Avery Dennison Corporation",
@@ -978,6 +1023,11 @@
 "name": "BridgeBio Pharma Inc",
 "sector": "Health Care",
 "marketCap": 17773623350
+},
+"BBNX": {
+"name": "Beta Bionics, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "BBUC": {
 "name": "Brookfield Business Corporation Subordinate Voting Shares",
@@ -1224,6 +1274,11 @@
 "sector": "Health Care",
 "marketCap": 5238197770
 },
+"BLZE": {
+"name": "Backblaze, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "BMA": {
 "name": "Banco Macro S.A.  ADR (representing Ten Class B Common Shares)",
 "sector": "Finance",
@@ -1459,6 +1514,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 9564773678
 },
+"BWAY": {
+"name": "Brainsway Ltd.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "BWIN": {
 "name": "The Baldwin Insurance Group Inc",
 "sector": "Finance",
@@ -1639,6 +1699,11 @@
 "sector": "Consumer Staples",
 "marketCap": 51403866745
 },
+"CCG": {
+"name": "Cheche Group Inc.",
+"sector": "Communication Services",
+"marketCap": 0
+},
 "CCI": {
 "name": "Crown Castle Inc",
 "sector": "Real Estate",
@@ -1658,6 +1723,11 @@
 "name": "Carnival Corporation Ltd. Common Shares",
 "sector": "Consumer Discretionary",
 "marketCap": 38576864601
+},
+"CCTG": {
+"name": "CCSC Technology International H",
+"sector": "Industrials",
+"marketCap": 0
 },
 "CCZ": {
 "name": "Comcast Holdings ZONES",
@@ -1693,6 +1763,11 @@
 "name": "Celanese Corporation",
 "sector": "Industrials",
 "marketCap": 4476265990
+},
+"CECO": {
+"name": "CECO Environmental Corp.",
+"sector": "Industrials",
+"marketCap": 0
 },
 "CEG": {
 "name": "Constellation Energy Corporation",
@@ -1884,6 +1959,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 13239593172
 },
+"CLYM": {
+"name": "Climb Bio, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "CM": {
 "name": "Canadian Imperial Bank of Commerce",
 "sector": "Finance",
@@ -1918,6 +1998,11 @@
 "name": "Cummins Inc",
 "sector": "Industrials",
 "marketCap": 58119654581
+},
+"CMPS": {
+"name": "COMPASS Pathways Plc - American",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "CMS": {
 "name": "CMS Energy Corporation",
@@ -2619,6 +2704,11 @@
 "sector": "Industrials",
 "marketCap": 9561032108
 },
+"DRUG": {
+"name": "Bright Minds Biosciences Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "DSGX": {
 "name": "Descartes Systems Group Inc (The)",
 "sector": "Technology",
@@ -3149,6 +3239,11 @@
 "sector": "Basic Materials",
 "marketCap": 5364577704
 },
+"FBL": {
+"name": "GraniteShares 2x Long META Dail",
+"sector": "",
+"marketCap": 0
+},
 "FBP": {
 "name": "First BanCorp. New",
 "sector": "Finance",
@@ -3193,6 +3288,11 @@
 "name": "FirstEnergy Corp.",
 "sector": "Utilities",
 "marketCap": 25580663700
+},
+"FEIM": {
+"name": "Frequency Electronics, Inc.",
+"sector": "Technology",
+"marketCap": 0
 },
 "FELE": {
 "name": "Franklin Electric Co. Inc",
@@ -3784,6 +3884,11 @@
 "sector": "Technology",
 "marketCap": 3108672573
 },
+"GRNQ": {
+"name": "Greenpro Capital Corp.",
+"sector": "Industrials",
+"marketCap": 0
+},
 "GS": {
 "name": "Goldman Sachs Group Inc (The)",
 "sector": "Finance",
@@ -3793,6 +3898,11 @@
 "name": "Globalstar Inc",
 "sector": "Consumer Discretionary",
 "marketCap": 11241887006
+},
+"GSIW": {
+"name": "Garden Stage Limited",
+"sector": "Financial Services",
+"marketCap": 0
 },
 "GSK": {
 "name": "GSK plc American Depositary Shares (Each representing two)",
@@ -4049,6 +4159,11 @@
 "sector": "Technology",
 "marketCap": 25126102679
 },
+"HQI": {
+"name": "HireQuest, Inc.",
+"sector": "Industrials",
+"marketCap": 0
+},
 "HQY": {
 "name": "HealthEquity Inc",
 "sector": "Consumer Discretionary",
@@ -4073,6 +4188,16 @@
 "name": "Hormel Foods Corporation",
 "sector": "Consumer Staples",
 "marketCap": 10014166138
+},
+"HROW": {
+"name": "Harrow, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
+"HSAI": {
+"name": "Hesai Group",
+"sector": "Consumer Cyclical",
+"marketCap": 0
 },
 "HSBC": {
 "name": "HSBC Holdings plc.",
@@ -4294,6 +4419,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 10402500000
 },
+"INKT": {
+"name": "MiNK Therapeutics, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "INSM": {
 "name": "Insmed Incorporated",
 "sector": "Health Care",
@@ -4333,6 +4463,11 @@
 "name": "Ionis Pharmaceuticals Inc",
 "sector": "Health Care",
 "marketCap": 4546681230
+},
+"IONX": {
+"name": "Defiance Daily Target 2X Long I",
+"sector": "",
+"marketCap": 0
 },
 "IOT": {
 "name": "Samsara Inc",
@@ -4453,6 +4588,11 @@
 "name": "J.B. Hunt Transport Services Inc",
 "sector": "Industrials",
 "marketCap": 19651438785
+},
+"JBIO": {
+"name": "Jade Biosciences, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "JBL": {
 "name": "Jabil Inc",
@@ -4764,6 +4904,11 @@
 "sector": "Real Estate",
 "marketCap": 15117201974
 },
+"LASR": {
+"name": "nLIGHT, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "LAUR": {
 "name": "Laureate Education Inc",
 "sector": "Real Estate",
@@ -4893,6 +5038,11 @@
 "name": "Linde plc",
 "sector": "Basic Materials",
 "marketCap": 223991566612
+},
+"LINC": {
+"name": "Lincoln Educational Services Co",
+"sector": "Consumer Defensive",
+"marketCap": 0
 },
 "LINE": {
 "name": "Lineage Inc",
@@ -5249,6 +5399,11 @@
 "sector": "Technology",
 "marketCap": 137602466649
 },
+"METU": {
+"name": "Direxion Daily META Bull 2X ETF",
+"sector": "",
+"marketCap": 0
+},
 "MFC": {
 "name": "Manulife Financial Corporation",
 "sector": "Finance",
@@ -5359,6 +5514,11 @@
 "sector": "Industrials",
 "marketCap": 38478300717
 },
+"MLTX": {
+"name": "MoonLake Immunotherapeutics",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "MMED": {
 "name": "MiniMed Group Inc",
 "sector": "Health Care",
@@ -5448,6 +5608,11 @@
 "name": "Monolithic Power Systems Inc",
 "sector": "Technology",
 "marketCap": 67360312320
+},
+"MRAM": {
+"name": "Everspin Technologies, Inc.",
+"sector": "Technology",
+"marketCap": 0
 },
 "MRCY": {
 "name": "Mercury Systems Inc",
@@ -5659,6 +5824,11 @@
 "sector": "Health Care",
 "marketCap": 16208141304
 },
+"NCEW": {
+"name": "New Century Logistics (BVI) Lim",
+"sector": "Industrials",
+"marketCap": 0
+},
 "NCLH": {
 "name": "Norwegian Cruise Line Holdings Ltd.",
 "sector": "Consumer Discretionary",
@@ -5694,10 +5864,20 @@
 "sector": "Basic Materials",
 "marketCap": 106901802941
 },
+"NEO": {
+"name": "NeoGenomics, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "NET": {
 "name": "Cloudflare Inc",
 "sector": "Technology",
 "marketCap": 125121904066
+},
+"NETG": {
+"name": "Leverage Shares 2X Long NET Dai",
+"sector": "",
+"marketCap": 0
 },
 "NEU": {
 "name": "NewMarket Corp",
@@ -5823,6 +6003,11 @@
 "name": "Insight Enterprises Inc",
 "sector": "Consumer Discretionary",
 "marketCap": 4708781746
+},
+"NSYS": {
+"name": "Nortech Systems Incorporated",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "NTAP": {
 "name": "NetApp Inc",
@@ -5964,6 +6149,11 @@
 "sector": "Industrials",
 "marketCap": 9959527535
 },
+"OCC": {
+"name": "Optical Cable Corporation",
+"sector": "Technology",
+"marketCap": 0
+},
 "OCTV": {
 "name": "Octave Intelligence plc Class B",
 "sector": "Technology",
@@ -6018,6 +6208,11 @@
 "name": "Okta Inc",
 "sector": "Technology",
 "marketCap": 36644613889
+},
+"OKTG": {
+"name": "Leverage Shares 2X Long OKTA Da",
+"sector": "",
+"marketCap": 0
 },
 "OLED": {
 "name": "Universal Display Corporation",
@@ -6149,6 +6344,11 @@
 "sector": "Technology",
 "marketCap": 26143390928
 },
+"OTLY": {
+"name": "Oatly Group AB",
+"sector": "Consumer Defensive",
+"marketCap": 0
+},
 "OTTR": {
 "name": "Otter Tail Corporation",
 "sector": "Utilities",
@@ -6279,6 +6479,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 9236232361
 },
+"PAYS": {
+"name": "Paysign, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "PAYX": {
 "name": "Paychex Inc",
 "sector": "Industrials",
@@ -6324,6 +6529,11 @@
 "sector": "Technology",
 "marketCap": 10860870992
 },
+"PCSA": {
+"name": "Processa Pharmaceuticals, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "PCTY": {
 "name": "Paylocity Holding Corporation",
 "sector": "Technology",
@@ -6338,6 +6548,11 @@
 "name": "PDD Holdings Inc American Depositary Shares",
 "sector": "Consumer Discretionary",
 "marketCap": 123123793963
+},
+"PDDL": {
+"name": "GraniteShares 2x Long PDD Daily",
+"sector": "",
+"marketCap": 0
 },
 "PDI": {
 "name": "PIMCO Dynamic Income Fund",
@@ -6429,6 +6644,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 21115671118
 },
+"PHOE": {
+"name": "Phoenix Asia Holdings Limited",
+"sector": "Industrials",
+"marketCap": 0
+},
 "PI": {
 "name": "Impinj Inc",
 "sector": "Technology",
@@ -6494,10 +6714,20 @@
 "sector": "Health Care",
 "marketCap": 3677446200
 },
+"PLTG": {
+"name": "Leverage Shares 2X Long PLTR Da",
+"sector": "",
+"marketCap": 0
+},
 "PLTR": {
 "name": "Palantir Technologies Inc",
 "sector": "Technology",
 "marketCap": 440648898045
+},
+"PLTU": {
+"name": "Direxion Daily PLTR Bull 2X ETF",
+"sector": "",
+"marketCap": 0
 },
 "PLXS": {
 "name": "Plexus Corp.",
@@ -6624,6 +6854,11 @@
 "sector": "Consumer Staples",
 "marketCap": 7892594172
 },
+"PRPO": {
+"name": "Precipio, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "PRS": {
 "name": "Prudential Financial Inc 5.625% Junior Subordinated Notes due 2058",
 "sector": "Finance",
@@ -6689,6 +6924,11 @@
 "sector": "Health Care",
 "marketCap": 9419130151
 },
+"PTIR": {
+"name": "GraniteShares 2x Long PLTR Dail",
+"sector": "",
+"marketCap": 0
+},
 "PTRN": {
 "name": "Pattern Group Inc Series A",
 "sector": "Consumer Discretionary",
@@ -6739,6 +6979,11 @@
 "sector": "Technology",
 "marketCap": 7835767515
 },
+"QMCO": {
+"name": "Quantum Corporation",
+"sector": "Technology",
+"marketCap": 0
+},
 "QNT": {
 "name": "Quantinuum Inc",
 "sector": "Technology",
@@ -6748,6 +6993,11 @@
 "name": "Restaurant Brands International Inc Common Shares",
 "sector": "Consumer Discretionary",
 "marketCap": 34809703443
+},
+"QTTB": {
+"name": "Q32 Bio Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "QTWO": {
 "name": "Q2 Holdings Inc",
@@ -7279,6 +7529,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 3059482671
 },
+"SHAZ": {
+"name": "SharonAI Holdings, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "SHC": {
 "name": "Sotera Health Company",
 "sector": "Health Care",
@@ -7318,6 +7573,11 @@
 "name": "Selective Insurance Group Inc",
 "sector": "Finance",
 "marketCap": 5865405087
+},
+"SILC": {
+"name": "Silicom Ltd",
+"sector": "Technology",
+"marketCap": 0
 },
 "SIM": {
 "name": "Grupo Simec S.A.B. de C.V. American Depositary Shares",
@@ -7418,6 +7678,11 @@
 "name": "SLM Corporation Floating Rate Non-Cumulative Preferred Stock Series B",
 "sector": "Finance",
 "marketCap": 12051571724
+},
+"SLNHP": {
+"name": "Soluna Holdings, Inc. - 9.0% Se",
+"sector": "Financial Services",
+"marketCap": 0
 },
 "SLS": {
 "name": "SELLAS Life Sciences Group Inc",
@@ -7859,6 +8124,11 @@
 "sector": "Health Care",
 "marketCap": 3789131671
 },
+"TATT": {
+"name": "TAT Technologies Ltd.",
+"sector": "Industrials",
+"marketCap": 0
+},
 "TBB": {
 "name": "AT&T Inc 5.350% Global Notes due 2066",
 "sector": "Telecommunications",
@@ -8179,6 +8449,11 @@
 "sector": "Industrials",
 "marketCap": 29932474463
 },
+"TSAT": {
+"name": "Telesat Corporation",
+"sector": "Technology",
+"marketCap": 0
+},
 "TSCO": {
 "name": "Tractor Supply Company",
 "sector": "Consumer Discretionary",
@@ -8308,6 +8583,11 @@
 "name": "Tyler Technologies Inc",
 "sector": "Technology",
 "marketCap": 16017521839
+},
+"TYRA": {
+"name": "Tyra Biosciences, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "U": {
 "name": "Unity Software Inc",
@@ -8499,6 +8779,11 @@
 "sector": "Finance",
 "marketCap": 7095527738
 },
+"VCYT": {
+"name": "Veracyte, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "VEEV": {
 "name": "Veeva Systems Inc",
 "sector": "Technology",
@@ -8644,6 +8929,11 @@
 "sector": "Telecommunications",
 "marketCap": 35554365000
 },
+"VOR": {
+"name": "Vor Biopharma Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "VOYA": {
 "name": "Voya Financial Inc",
 "sector": "Finance",
@@ -8703,6 +8993,11 @@
 "name": "Vistra Corp.",
 "sector": "Utilities",
 "marketCap": 44189187727
+},
+"VSTL": {
+"name": "Defiance Daily Target 2X Long V",
+"sector": "",
+"marketCap": 0
 },
 "VSXY": {
 "name": "Victorias Secret & Co.",
@@ -9063,6 +9358,11 @@
 "name": "Block Inc",
 "sector": "Technology",
 "marketCap": 43981998110
+},
+"YB": {
+"name": "Yuanbao Inc.",
+"sector": "Technology",
+"marketCap": 0
 },
 "YOU": {
 "name": "Clear Secure Inc",
