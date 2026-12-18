@@ -433,6 +433,7 @@ def main():
     if missing:
         log(f"[Momentum] fetching metadata for {len(missing)} rows with no sector...")
         learned = 0
+        failures = [0]
         for item in missing:
             t = item["ticker"]
             cached = META_CACHE.get(t)
@@ -442,21 +443,34 @@ def main():
                 if not item.get("marketCap"):
                     item["marketCap"] = int(cached.get("marketCap") or 0)
                 continue
-            try:
-                info = yf.Ticker(t).info or {}
-                name = info.get("shortName") or info.get("longName")
-                sector = info.get("sector")
-                if name:
-                    item["name"] = name
-                if sector:
-                    item["sector"] = sector
-                    learned += 1
-                if name or sector:
-                    META_CACHE[t] = {"name": name or t,
-                                     "sector": sector or "",
-                                     "marketCap": int(item.get("marketCap") or 0)}
-            except Exception:
-                pass
+            info = {}
+            # Right after Phase 2 the same Yahoo endpoint has just served ~108
+            # calls, and answers to this second batch come back empty (2026-12-19:
+            # 142/142). Pace the calls and retry once before giving up, and log
+            # the reason so a rate limit is distinguishable from "no such data".
+            for attempt in (1, 2):
+                try:
+                    info = yf.Ticker(t).info or {}
+                except Exception as e:
+                    if attempt == 2 and failures[0] < 3:
+                        failures[0] += 1
+                        log(f"    [momentum] {t}: {type(e).__name__}: {str(e)[:100]}")
+                    info = {}
+                if info.get("sector"):
+                    break
+                time.sleep(2.0 if attempt == 1 else 0.4)
+            name = info.get("shortName") or info.get("longName")
+            sector = info.get("sector")
+            if name:
+                item["name"] = name
+            if sector:
+                item["sector"] = sector
+                learned += 1
+            if name or sector:
+                META_CACHE[t] = {"name": name or t,
+                                 "sector": sector or "",
+                                 "marketCap": int(item.get("marketCap") or 0)}
+            time.sleep(0.3)
         if learned:
             try:
                 with open(META_CACHE_FILE, "w") as f:
