@@ -319,6 +319,11 @@
 "sector": "Real Estate",
 "marketCap": 14370837652
 },
+"AIFU": {
+"name": "AIFU Inc.",
+"sector": "Financial Services",
+"marketCap": 0
+},
 "AIG": {
 "name": "American International Group Inc New",
 "sector": "Finance",
@@ -479,6 +484,11 @@
 "sector": "Finance",
 "marketCap": 39510524954
 },
+"AMPL": {
+"name": "Amplitude, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "AMRX": {
 "name": "Amneal Pharmaceuticals Inc",
 "sector": "Health Care",
@@ -558,6 +568,11 @@
 "name": "A.O. Smith Corporation",
 "sector": "Consumer Discretionary",
 "marketCap": 8020781963
+},
+"AOSL": {
+"name": "Alpha and Omega Semiconductor L",
+"sector": "Technology",
+"marketCap": 0
 },
 "APA": {
 "name": "APA Corporation",
@@ -764,6 +779,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 9202629555
 },
+"ASUR": {
+"name": "Asure Software Inc",
+"sector": "Technology",
+"marketCap": 0
+},
 "ASX": {
 "name": "ASE Technology Holding Co. Ltd. American Depositary Shares (each representing Two Common Shares)",
 "sector": "Technology",
@@ -783,6 +803,11 @@
 "name": "A10 Networks Inc",
 "sector": "Telecommunications",
 "marketCap": 3176532406
+},
+"ATEX": {
+"name": "Anterix Inc.",
+"sector": "Communication Services",
+"marketCap": 0
 },
 "ATHS": {
 "name": "Athene Holding Ltd. 7.250% Fixed-Rate Reset Junior Subordinated Debentures due 2064",
@@ -1499,6 +1524,11 @@
 "sector": "Consumer Staples",
 "marketCap": 148092401357
 },
+"BUG": {
+"name": "Global X Cybersecurity ETF",
+"sector": "",
+"marketCap": 0
+},
 "BURL": {
 "name": "Burlington Stores Inc",
 "sector": "Consumer Discretionary",
@@ -1664,6 +1694,11 @@
 "sector": "Finance",
 "marketCap": 8007336630
 },
+"CBIO": {
+"name": "Crescent Biopharma, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "CBOE": {
 "name": "Cboe Global Markets Inc",
 "sector": "Finance",
@@ -1828,6 +1863,11 @@
 "name": "CG Oncology Inc Common stock",
 "sector": "Health Care",
 "marketCap": 7083436633
+},
+"CHA": {
+"name": "Chagee Holdings Limited",
+"sector": "Consumer Cyclical",
+"marketCap": 0
 },
 "CHD": {
 "name": "Church & Dwight Company Inc",
@@ -2304,6 +2344,11 @@
 "sector": "Technology",
 "marketCap": 26528852858
 },
+"CSCL": {
+"name": "Direxion Daily CSCO Bull 2X ETF",
+"sector": "",
+"marketCap": 0
+},
 "CSCO": {
 "name": "Cisco Systems Inc (DE)",
 "sector": "Telecommunications",
@@ -2498,6 +2543,11 @@
 "name": "Donaldson Company Inc",
 "sector": "Industrials",
 "marketCap": 9904527074
+},
+"DCTH": {
+"name": "Delcath Systems, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "DD": {
 "name": "DuPont de Nemours Inc",
@@ -2754,6 +2804,11 @@
 "sector": "Utilities",
 "marketCap": 15457716988
 },
+"DUOG": {
+"name": "Leverage Shares 2X Long DUOL Da",
+"sector": "",
+"marketCap": 0
+},
 "DUOL": {
 "name": "Duolingo Inc",
 "sector": "Technology",
@@ -2933,6 +2988,11 @@
 "name": "EMCOR Group Inc",
 "sector": "Industrials",
 "marketCap": 28607599234
+},
+"EML": {
+"name": "Eastern Company (The)",
+"sector": "Industrials",
+"marketCap": 0
 },
 "EMN": {
 "name": "Eastman Chemical Company",
@@ -3124,6 +3184,11 @@
 "sector": "Technology",
 "marketCap": 122435775000
 },
+"ETON": {
+"name": "Eton Pharmaceuticals, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "ETR": {
 "name": "Entergy Corporation",
 "sector": "Utilities",
@@ -3133,6 +3198,11 @@
 "name": "Etsy Inc",
 "sector": "Consumer Discretionary",
 "marketCap": 6395614682
+},
+"EVER": {
+"name": "EverQuote, Inc.",
+"sector": "Communication Services",
+"marketCap": 0
 },
 "EVR": {
 "name": "Evercore Inc",
@@ -3609,6 +3679,11 @@
 "sector": "Industrials",
 "marketCap": 27598005150
 },
+"FWRG": {
+"name": "First Watch Restaurant Group, I",
+"sector": "Consumer Cyclical",
+"marketCap": 0
+},
 "G": {
 "name": "Genpact Limited",
 "sector": "Consumer Discretionary",
@@ -3633,6 +3708,11 @@
 "name": "Golub Capital BDC Inc",
 "sector": "Finance",
 "marketCap": 3032469385
+},
+"GCT": {
+"name": "GigaCloud Technology Inc",
+"sector": "Technology",
+"marketCap": 0
 },
 "GD": {
 "name": "General Dynamics Corporation",
@@ -4309,6 +4389,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 5883157870
 },
+"ICCC": {
+"name": "ImmuCell Corporation",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "ICE": {
 "name": "Intercontinental Exchange Inc",
 "sector": "Finance",
@@ -4829,6 +4914,11 @@
 "sector": "Consumer Staples",
 "marketCap": 186974071363
 },
+"KPLT": {
+"name": "Katapult Holdings, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "KR": {
 "name": "Kroger Company (The)",
 "sector": "Consumer Staples",
@@ -5024,10 +5114,25 @@
 "sector": "Technology",
 "marketCap": 3060919181
 },
+"LIFE": {
+"name": "Ethos Technologies Inc.",
+"sector": "Financial Services",
+"marketCap": 0
+},
 "LII": {
 "name": "Lennox International Inc",
 "sector": "Industrials",
 "marketCap": 11731439327
+},
+"LILA": {
+"name": "Liberty Latin America Ltd.",
+"sector": "Communication Services",
+"marketCap": 0
+},
+"LILAK": {
+"name": "Liberty Latin America Ltd.",
+"sector": "Communication Services",
+"marketCap": 0
 },
 "LILAP": {
 "name": "Liberty Latin America Ltd. 9.0% Fixed Rate Cumulative Perpetual Redeemable Series A Preference Shares",
@@ -5438,6 +5543,11 @@
 "name": "McGrath RentCorp",
 "sector": "Consumer Discretionary",
 "marketCap": 3002418234
+},
+"MGRT": {
+"name": "Mega Fortune Company Limited",
+"sector": "Technology",
+"marketCap": 0
 },
 "MGY": {
 "name": "Magnolia Oil & Gas Corporation",
@@ -5989,6 +6099,11 @@
 "sector": "Industrials",
 "marketCap": 5551252646
 },
+"NRC": {
+"name": "NRC Health",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "NRG": {
 "name": "NRG Energy Inc",
 "sector": "Utilities",
@@ -6063,6 +6178,11 @@
 "name": "NVIDIA Corporation",
 "sector": "Technology",
 "marketCap": 2953440000000
+},
+"NVDD": {
+"name": "Direxion Daily NVDA Bear 1X ETF",
+"sector": "",
+"marketCap": 0
 },
 "NVMI": {
 "name": "Nova Ltd.",
@@ -6934,6 +7054,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 3458032836
 },
+"PUBM": {
+"name": "PubMatic, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "PUK": {
 "name": "Prudential Public Limited Company",
 "sector": "Finance",
@@ -6943,6 +7068,11 @@
 "name": "PVH Corp.",
 "sector": "Industrials",
 "marketCap": 3949171621
+},
+"PVLA": {
+"name": "Palvella Therapeutics, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "PWR": {
 "name": "Quanta Services Inc",
@@ -6984,6 +7114,11 @@
 "sector": "Technology",
 "marketCap": 0
 },
+"QNST": {
+"name": "QuinStreet, Inc.",
+"sector": "Communication Services",
+"marketCap": 0
+},
 "QNT": {
 "name": "Quantinuum Inc",
 "sector": "Technology",
@@ -7004,6 +7139,11 @@
 "sector": "Technology",
 "marketCap": 3526490417
 },
+"QUIK": {
+"name": "QuickLogic Corporation",
+"sector": "Technology",
+"marketCap": 0
+},
 "QXO": {
 "name": "QXO Inc",
 "sector": "Consumer Discretionary",
@@ -7023,6 +7163,11 @@
 "name": "Ralliant Corporation",
 "sector": "Industrials",
 "marketCap": 8056560564
+},
+"RARE": {
+"name": "Ultragenyx Pharmaceutical Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "RBA": {
 "name": "RB Global Inc",
@@ -7073,6 +7218,11 @@
 "name": "Dr. Reddy's Laboratories Ltd",
 "sector": "Health Care",
 "marketCap": 12469775132
+},
+"REAL": {
+"name": "The RealReal, Inc.",
+"sector": "Consumer Cyclical",
+"marketCap": 0
 },
 "REG": {
 "name": "Regency Centers Corporation",
@@ -7384,6 +7534,11 @@
 "sector": "Technology",
 "marketCap": 13732928048
 },
+"SAMG": {
+"name": "Silvercrest Asset Management Gr",
+"sector": "Financial Services",
+"marketCap": 0
+},
 "SAN": {
 "name": "Banco Santander S.A. Sponsored ADR (Spain)",
 "sector": "Finance",
@@ -7423,6 +7578,11 @@
 "name": "Seacoast Banking Corporation of Florida",
 "sector": "Finance",
 "marketCap": 3015065063
+},
+"SBGI": {
+"name": "Sinclair, Inc.",
+"sector": "Communication Services",
+"marketCap": 0
 },
 "SBLK": {
 "name": "Star Bulk Carriers Corp. Common Shares",
@@ -7478,6 +7638,16 @@
 "name": "Seneca Foods Corp.",
 "sector": "Consumer Staples",
 "marketCap": 6069389776
+},
+"SENS": {
+"name": "Senseonics Holdings, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
+"SEPN": {
+"name": "Septerna, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "SEZL": {
 "name": "Sezzle Inc",
@@ -7559,10 +7729,20 @@
 "sector": "Technology",
 "marketCap": 216470193907
 },
+"SHPU": {
+"name": "Direxion Daily SHOP Bull 2X ETF",
+"sector": "",
+"marketCap": 0
+},
 "SHW": {
 "name": "Sherwin-Williams Company (The)",
 "sector": "Consumer Discretionary",
 "marketCap": 80909053253
+},
+"SIBN": {
+"name": "SI-BONE, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "SIG": {
 "name": "Signet Jewelers Limited Common Shares",
@@ -7719,10 +7899,20 @@
 "sector": "Industrials",
 "marketCap": 3048321447
 },
+"SMID": {
+"name": "Smith-Midland Corporation",
+"sector": "Basic Materials",
+"marketCap": 0
+},
 "SMMT": {
 "name": "Summit Therapeutics Inc",
 "sector": "Health Care",
 "marketCap": 18082662186
+},
+"SMPL": {
+"name": "The Simply Good Foods Company",
+"sector": "Consumer Defensive",
+"marketCap": 0
 },
 "SMTC": {
 "name": "Semtech Corporation",
@@ -7828,6 +8018,11 @@
 "name": "Sonoco Products Company",
 "sector": "Consumer Discretionary",
 "marketCap": 4345588641
+},
+"SONO": {
+"name": "Sonos, Inc.",
+"sector": "Technology",
+"marketCap": 0
 },
 "SONY": {
 "name": "Sony Group Corporation American Depositary Shares",
@@ -7969,6 +8164,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 3818023390
 },
+"STOK": {
+"name": "Stoke Therapeutics, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "STRC": {
 "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
 "sector": "Technology",
@@ -8043,6 +8243,11 @@
 "name": "Smurfit WestRock plc",
 "sector": "Consumer Discretionary",
 "marketCap": 19654025791
+},
+"SWBI": {
+"name": "Smith & Wesson Brands, Inc.",
+"sector": "Industrials",
+"marketCap": 0
 },
 "SWK": {
 "name": "Stanley Black & Decker Inc",
@@ -8423,6 +8628,11 @@
 "name": "Terreno Realty Corporation",
 "sector": "Finance",
 "marketCap": 6919221167
+},
+"TRNS": {
+"name": "Transcat, Inc.",
+"sector": "Industrials",
+"marketCap": 0
 },
 "TROW": {
 "name": "T. Rowe Price Group Inc",
@@ -9068,6 +9278,11 @@
 "name": "WaterBridge Infrastructure LLC Shares Representing Limited Liability Company Interests",
 "sector": "Energy",
 "marketCap": 3460194434
+},
+"WCBR": {
+"name": "WisdomTree Cybersecurity Fund",
+"sector": "",
+"marketCap": 0
 },
 "WCC": {
 "name": "WESCO International Inc",
