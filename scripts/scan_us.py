@@ -394,6 +394,15 @@ def main():
                 # Only fill what .info actually knows. Assigning
                 # `info.get(...) or ticker` unconditionally wiped the values the
                 # cache had just supplied, because .info returns {} on runners.
+                # Skip the call entirely when the cache already knows both name
+                # and sector: those ~100 requests are what pushed the momentum
+                # batch over Yahoo's rate limit later in the run.
+                known = META_CACHE.get(item["ticker"]) or {}
+                if known.get("name") and known.get("sector"):
+                    item["name"] = known["name"]
+                    item["sector"] = known["sector"]
+                    kept.append(item)
+                    continue
                 try:
                     info = tk.info or {}
                     name = info.get("shortName") or info.get("longName")
