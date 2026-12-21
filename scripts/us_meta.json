@@ -584,6 +584,11 @@
 "sector": "Finance",
 "marketCap": 3002160666
 },
+"APC": {
+"name": "ARKO Petroleum Corp.",
+"sector": "Energy",
+"marketCap": 0
+},
 "APD": {
 "name": "Air Products and Chemicals Inc",
 "sector": "Basic Materials",
@@ -824,6 +829,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 4211267081
 },
+"ATNI": {
+"name": "ATN International, Inc.",
+"sector": "Communication Services",
+"marketCap": 0
+},
 "ATO": {
 "name": "Atmos Energy Corporation",
 "sector": "Utilities",
@@ -869,10 +879,30 @@
 "sector": "Industrials",
 "marketCap": 6277000945
 },
+"AVGG": {
+"name": "Leverage Shares 2X Long AVGO Da",
+"sector": "",
+"marketCap": 0
+},
 "AVGO": {
 "name": "Broadcom Inc",
 "sector": "Technology",
 "marketCap": 1720939795478
+},
+"AVGU": {
+"name": "GraniteShares 2x Long AVGO Dail",
+"sector": "",
+"marketCap": 0
+},
+"AVGX": {
+"name": "Defiance Daily Target 2X Long A",
+"sector": "",
+"marketCap": 0
+},
+"AVL": {
+"name": "Direxion Daily AVGO Bull 2X ETF",
+"sector": "",
+"marketCap": 0
 },
 "AVNT": {
 "name": "Avient Corporation",
@@ -2894,6 +2924,11 @@
 "sector": "Utilities",
 "marketCap": 42138527110
 },
+"EDRY": {
+"name": "EuroDry Ltd.",
+"sector": "Industrials",
+"marketCap": 0
+},
 "EDU": {
 "name": "New Oriental Education & Technology Group Inc Sponsored ADR representing 10 Ordinary Share (Cayman Islands)",
 "sector": "Real Estate",
@@ -2948,6 +2983,11 @@
 "name": "Entergy Louisiana Inc Collateral Trust Mortgage Bonds 4.875 % Series due September 1 2066",
 "sector": "Utilities",
 "marketCap": 3848937814
+},
+"ELE": {
+"name": "Elemental Royalty Corporation",
+"sector": "Basic Materials",
+"marketCap": 0
 },
 "ELF": {
 "name": "e.l.f. Beauty Inc",
@@ -3564,6 +3604,11 @@
 "sector": "Real Estate",
 "marketCap": 7275204690
 },
+"FRD": {
+"name": "Friedman Industries Inc.",
+"sector": "Basic Materials",
+"marketCap": 0
+},
 "FRHC": {
 "name": "Freedom Holding Corp.",
 "sector": "Finance",
@@ -3643,6 +3688,11 @@
 "name": "Fortinet Inc",
 "sector": "Technology",
 "marketCap": 127912965908
+},
+"FTRE": {
+"name": "Fortrea Holdings Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "FTS": {
 "name": "Fortis Inc Common Shares",
@@ -5589,6 +5639,11 @@
 "sector": "Health Care",
 "marketCap": 7334437643
 },
+"MITK": {
+"name": "Mitek Systems, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "MKC": {
 "name": "McCormick & Company Incorporated",
 "sector": "Consumer Staples",
@@ -6914,6 +6969,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 25005880000
 },
+"PPIH": {
+"name": "Perma-Pipe International Holdin",
+"sector": "Industrials",
+"marketCap": 0
+},
 "PPL": {
 "name": "PPL Corporation",
 "sector": "Utilities",
@@ -7329,6 +7389,11 @@
 "sector": "Industrials",
 "marketCap": 33996405018
 },
+"RKLX": {
+"name": "Defiance Daily Target 2X Long R",
+"sector": "",
+"marketCap": 0
+},
 "RKT": {
 "name": "Rocket Companies Inc",
 "sector": "Finance",
@@ -7474,6 +7539,11 @@
 "sector": "Health Care",
 "marketCap": 37935510531
 },
+"RVNL": {
+"name": "GraniteShares 2x Long RIVN Dail",
+"sector": "",
+"marketCap": 0
+},
 "RVTY": {
 "name": "Revvity Inc",
 "sector": "Industrials",
@@ -7528,6 +7598,11 @@
 "name": "Science Applications International Corporation",
 "sector": "Technology",
 "marketCap": 6149155023
+},
+"SAIH": {
+"name": "SAIHEAT Limited",
+"sector": "Technology",
+"marketCap": 0
 },
 "SAIL": {
 "name": "SailPoint Inc",
@@ -8323,6 +8398,11 @@
 "name": "Molson Coors Beverage Company Class B",
 "sector": "Consumer Staples",
 "marketCap": 6772802009
+},
+"TARK": {
+"name": "Tradr 2X Long Innovation ETF",
+"sector": "",
+"marketCap": 0
 },
 "TARS": {
 "name": "Tarsus Pharmaceuticals Inc",
