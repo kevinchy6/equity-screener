@@ -4879,6 +4879,11 @@
 "sector": "Consumer Staples",
 "marketCap": 27577295297
 },
+"KIDS": {
+"name": "OrthoPediatrics Corp.",
+"sector": "Healthcare",
+"marketCap": 0
+},
 "KIM": {
 "name": "Kimco Realty Corporation (HC)",
 "sector": "Real Estate",
@@ -5438,6 +5443,11 @@
 "name": "Matson Inc",
 "sector": "Consumer Discretionary",
 "marketCap": 5552652297
+},
+"MAZE": {
+"name": "Maze Therapeutics, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "MBGL": {
 "name": "Mobility Global Inc",
@@ -6049,6 +6059,11 @@
 "sector": "Industrials",
 "marketCap": 6363250060
 },
+"NEXN": {
+"name": "Nexxen International Ltd.",
+"sector": "Communication Services",
+"marketCap": 0
+},
 "NFEGP": {
 "name": "New Fortress Energy Inc Series A Mandatorily Convertible Preferred Stock",
 "sector": "Utilities",
@@ -6188,6 +6203,11 @@
 "name": "NetEase Inc American Depositary Shares",
 "sector": "Technology",
 "marketCap": 68349901327
+},
+"NTGR": {
+"name": "NETGEAR, Inc.",
+"sector": "Technology",
+"marketCap": 0
 },
 "NTNX": {
 "name": "Nutanix Inc",
@@ -8409,6 +8429,11 @@
 "sector": "Health Care",
 "marketCap": 3789131671
 },
+"TASK": {
+"name": "TaskUs, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "TATT": {
 "name": "TAT Technologies Ltd.",
 "sector": "Industrials",
@@ -8918,6 +8943,11 @@
 "name": "UFP Industries Inc",
 "sector": "Basic Materials",
 "marketCap": 3880636838
+},
+"UFPT": {
+"name": "UFP Technologies, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "UGI": {
 "name": "UGI Corporation",
