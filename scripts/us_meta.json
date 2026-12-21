@@ -254,6 +254,11 @@
 "sector": "Finance",
 "marketCap": 22439332556
 },
+"AFYA": {
+"name": "Afya Limited",
+"sector": "Consumer Defensive",
+"marketCap": 0
+},
 "AG": {
 "name": "First Majestic Silver Corp. (Canada)",
 "sector": "Basic Materials",
@@ -1278,6 +1283,11 @@
 "name": "BJ's Wholesale Club Holdings Inc",
 "sector": "Consumer Discretionary",
 "marketCap": 12115979481
+},
+"BJRI": {
+"name": "BJ's Restaurants, Inc.",
+"sector": "Consumer Cyclical",
+"marketCap": 0
 },
 "BKH": {
 "name": "Black Hills Corporation",
@@ -3319,6 +3329,11 @@
 "sector": "Telecommunications",
 "marketCap": 3929167335
 },
+"EYE": {
+"name": "National Vision Holdings, Inc.",
+"sector": "Consumer Cyclical",
+"marketCap": 0
+},
 "F": {
 "name": "Ford Motor Company",
 "sector": "Industrials",
@@ -3518,6 +3533,11 @@
 "name": "Flagstar Bank N.A.",
 "sector": "Finance",
 "marketCap": 4024075519
+},
+"FLGT": {
+"name": "Fulgent Genetics, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "FLR": {
 "name": "Fluor Corporation",
@@ -3803,6 +3823,11 @@
 "name": "Gen Digital Inc",
 "sector": "Technology",
 "marketCap": 18017794550
+},
+"GENB": {
+"name": "Generate Biomedicines, Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "GEO": {
 "name": "Geo Group Inc (The) REIT",
@@ -6199,6 +6224,11 @@
 "sector": "Technology",
 "marketCap": 34713209097
 },
+"NTCT": {
+"name": "NetScout Systems, Inc.",
+"sector": "Technology",
+"marketCap": 0
+},
 "NTES": {
 "name": "NetEase Inc American Depositary Shares",
 "sector": "Technology",
@@ -6248,6 +6278,11 @@
 "name": "Nucor Corporation",
 "sector": "Industrials",
 "marketCap": 54796401517
+},
+"NVCR": {
+"name": "NovoCure Limited",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "NVDA": {
 "name": "NVIDIA Corporation",
@@ -6988,6 +7023,11 @@
 "name": "PPG Industries Inc",
 "sector": "Consumer Discretionary",
 "marketCap": 25005880000
+},
+"PPHC": {
+"name": "Public Policy Holding Company, ",
+"sector": "Industrials",
+"marketCap": 0
 },
 "PPIH": {
 "name": "Perma-Pipe International Holdin",
@@ -9338,6 +9378,11 @@
 "name": "Viatris Inc",
 "sector": "Health Care",
 "marketCap": 22115111722
+},
+"VTVT": {
+"name": "vTv Therapeutics Inc.",
+"sector": "Healthcare",
+"marketCap": 0
 },
 "VVV": {
 "name": "Valvoline Inc",
