@@ -529,6 +529,11 @@
 "sector": "Consumer Discretionary",
 "marketCap": 2704149627564
 },
+"AMZU": {
+"name": "Direxion Daily AMZN Bull 2X ETF",
+"sector": "",
+"marketCap": 0
+},
 "AN": {
 "name": "AutoNation Inc",
 "sector": "Consumer Discretionary",
@@ -1048,6 +1053,11 @@
 "name": "Brookfield Asset Management Inc Limited Voting Shares",
 "sector": "Real Estate",
 "marketCap": 78248095258
+},
+"BAND": {
+"name": "Bandwidth Inc.",
+"sector": "Technology",
+"marketCap": 0
 },
 "BANF": {
 "name": "BancFirst Corporation",
