@@ -534,6 +534,11 @@
 "sector": "",
 "marketCap": 0
 },
+"AMZZ": {
+"name": "GraniteShares 2x Long AMZN Dail",
+"sector": "",
+"marketCap": 0
+},
 "AN": {
 "name": "AutoNation Inc",
 "sector": "Consumer Discretionary",
@@ -2388,6 +2393,11 @@
 "name": "CrowdStrike Holdings Inc",
 "sector": "Technology",
 "marketCap": 242252018226
+},
+"CRWL": {
+"name": "GraniteShares 2x Long CRWD Dail",
+"sector": "",
+"marketCap": 0
 },
 "CRWV": {
 "name": "CoreWeave Inc",
@@ -6989,6 +6999,11 @@
 "sector": "Health Care",
 "marketCap": 275959979114
 },
+"PMTS": {
+"name": "CPI Card Group Inc.",
+"sector": "Financial Services",
+"marketCap": 0
+},
 "PNC": {
 "name": "PNC Financial Services Group Inc (The)",
 "sector": "Finance",
@@ -7143,6 +7158,11 @@
 "name": "Public Storage",
 "sector": "Real Estate",
 "marketCap": 60367249937
+},
+"PSIX": {
+"name": "Power Solutions International, ",
+"sector": "Industrials",
+"marketCap": 0
 },
 "PSMT": {
 "name": "PriceSmart Inc",
@@ -8398,6 +8418,11 @@
 "name": "Supernus Inc",
 "sector": "Health Care",
 "marketCap": 6244186386
+},
+"SVAQU": {
+"name": "Silicon Valley Acquisition Corp",
+"sector": "Financial Services",
+"marketCap": 0
 },
 "SW": {
 "name": "Smurfit WestRock plc",
@@ -9658,6 +9683,11 @@
 "name": "Wintrust Financial Corporation",
 "sector": "Finance",
 "marketCap": 8561736693
+},
+"WTGUU": {
+"name": "Wintergreen Acquisition Corp.",
+"sector": "Financial Services",
+"marketCap": 0
 },
 "WTM": {
 "name": "White Mountains Insurance Group Ltd.",
