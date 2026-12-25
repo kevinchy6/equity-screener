@@ -339,6 +339,11 @@
 "sector": "Industrials",
 "marketCap": 4229234881
 },
+"AIRT": {
+"name": "Air T, Inc.",
+"sector": "Industrials",
+"marketCap": 0
+},
 "AIT": {
 "name": "Applied Industrial Technologies Inc",
 "sector": "Consumer Discretionary",
@@ -5829,6 +5834,11 @@
 "sector": "Energy",
 "marketCap": 92682165289
 },
+"MPG": {
+"name": "Leverage Shares 2X Long MP Dail",
+"sector": "",
+"marketCap": 0
+},
 "MPLX": {
 "name": "MPLX LP Common Units Representing Limited Partner Interests",
 "sector": "Energy",
@@ -7363,6 +7373,11 @@
 "name": "Reddit Inc",
 "sector": "Technology",
 "marketCap": 18888428766
+},
+"RDIB": {
+"name": "Reading International Inc",
+"sector": "Communication Services",
+"marketCap": 0
 },
 "RDN": {
 "name": "Radian Group Inc",
@@ -9003,6 +9018,11 @@
 "name": "United Airlines Holdings Inc",
 "sector": "Consumer Discretionary",
 "marketCap": 34032685781
+},
+"UBCP": {
+"name": "United Bancorp, Inc.",
+"sector": "Financial Services",
+"marketCap": 0
 },
 "UBER": {
 "name": "Uber Technologies Inc",
