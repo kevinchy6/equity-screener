@@ -47,6 +47,34 @@ UNIVERSE_FILE = os.path.join(SCRIPT_DIR, "us_universe.txt")
 # Actions IPs (intermittent since 2026-11-11). Yahoo's .info that would replace
 # it is blocked from runners, so without this the sector column just goes blank.
 META_CACHE_FILE = os.path.join(SCRIPT_DIR, "us_meta.json")
+# Two vocabularies end up in the same list: the Nasdaq screener API / the
+# bundled cache use Nasdaq's names, yfinance .info uses Yahoo's. Left alone the
+# page grows two sector cards for one industry ("Health Care" 20 and
+# "Healthcare" 23) and each filter shows only half the stocks. Fold the Yahoo
+# spellings onto the Nasdaq ones (2026-12-26).
+SECTOR_ALIASES = {
+    "Healthcare": "Health Care",
+    "Consumer Cyclical": "Consumer Discretionary",
+    "Consumer Defensive": "Consumer Staples",
+    "Financial Services": "Financials",
+    "Finance": "Financials",
+    "Basic Materials": "Materials",
+    "Telecommunications": "Communication Services",
+    "Miscellaneous": "Other",
+    "Technology Services": "Technology",
+    "Electronic Technology": "Technology",
+    "Misc": "Other",
+}
+
+
+def normalize_sector(sector):
+    if not sector:
+        return ""
+    sector = str(sector).strip()
+    return SECTOR_ALIASES.get(sector, sector)
+
+
+
 try:
     with open(META_CACHE_FILE) as _f:
         META_CACHE = json.load(_f)
@@ -502,6 +530,12 @@ def main():
     if len(passing) == 0 and (failed_chunks > total_chunks * 0.3):
         log("[GUARD] 0 results AND >30% chunks failed → keeping previous data, exiting 1")
         sys.exit(1)
+
+    # One vocabulary on the page, whichever source supplied each row.
+    for item in passing:
+        item["sector"] = normalize_sector(item.get("sector"))
+    for item in momentum:
+        item["sector"] = normalize_sector(item.get("sector"))
 
     output = {
         "stocks": passing,
