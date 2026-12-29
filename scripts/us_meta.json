@@ -4774,6 +4774,11 @@
 "sector": "Industrials",
 "marketCap": 16520842881
 },
+"JACK": {
+"name": "Jack In The Box Inc.",
+"sector": "Consumer Cyclical",
+"marketCap": 0
+},
 "JAN": {
 "name": "Janus Living Inc-1",
 "sector": "Real Estate",
@@ -7458,6 +7463,11 @@
 "name": "Reinsurance Group of America Incorporated",
 "sector": "Finance",
 "marketCap": 15678329308
+},
+"RGCO": {
+"name": "RGC Resources Inc.",
+"sector": "Utilities",
+"marketCap": 0
 },
 "RGEN": {
 "name": "Repligen Corporation",
