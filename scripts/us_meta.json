@@ -1464,6 +1464,11 @@
 "sector": "Energy",
 "marketCap": 105620402028
 },
+"BPACU": {
+"name": "Blueport Acquisition Ltd",
+"sector": "",
+"marketCap": 0
+},
 "BPOP": {
 "name": "Popular Inc",
 "sector": "Finance",
@@ -8461,6 +8466,11 @@
 },
 "SVAQU": {
 "name": "Silicon Valley Acquisition Corp",
+"sector": "Financial Services",
+"marketCap": 0
+},
+"SVRN": {
+"name": "SVRN, Inc.",
 "sector": "Financial Services",
 "marketCap": 0
 },
